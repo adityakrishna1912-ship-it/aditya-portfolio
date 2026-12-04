@@ -9,7 +9,7 @@ window.PORTFOLIO_FILES = [
     "subject": "Political Science",
     "section": "Pen and Paper Test",
     "title": "Test 1 Politics",
-    "path": "portfolio-files/SOCIAL SCIENCE/POLITICS /Test 1 Politics.pdf"
+    "path": "portfolio-files/SOCIAL SCIENCE/POLITICS/Test 1 Politics.pdf"
   },
   {
     "subject": "Mathematics",
@@ -45,7 +45,7 @@ window.PORTFOLIO_FILES = [
     "subject": "History",
     "section": "Pen and Paper Test",
     "title": "Pt 1 hist",
-    "path": "portfolio-files/SOCIAL SCIENCE/HISTORY /Pt 1 hist.pdf"
+    "path": "portfolio-files/SOCIAL SCIENCE/HISTORY/Pt 1 hist.pdf"
   },
   {
     "subject": "Mathematics",
@@ -57,25 +57,25 @@ window.PORTFOLIO_FILES = [
     "subject": "Economics",
     "section": "Pen and Paper Test",
     "title": "Eco pt 1",
-    "path": "portfolio-files/SOCIAL SCIENCE/ECONOMICS /Eco pt 1.pdf"
+    "path": "portfolio-files/SOCIAL SCIENCE/ECONOMICS/Eco pt 1.pdf"
   },
   {
     "subject": "Political Science",
     "section": "Extra Work Done",
     "title": "Student council hierarchy",
-    "path": "portfolio-files/SOCIAL SCIENCE/POLITICS /Student council hierarchy.png"
+    "path": "portfolio-files/SOCIAL SCIENCE/POLITICS/Student council hierarchy.png"
   },
   {
     "subject": "Economics",
     "section": "Multiple Assessment",
     "title": "Cheque",
-    "path": "portfolio-files/SOCIAL SCIENCE/ECONOMICS /Cheque.pdf"
+    "path": "portfolio-files/SOCIAL SCIENCE/ECONOMICS/Cheque.pdf"
   },
   {
     "subject": "Geography",
     "section": "Multiple Assessment",
     "title": "Soil map",
-    "path": "portfolio-files/SOCIAL SCIENCE/GEOGRAPHY /Soil map.png"
+    "path": "portfolio-files/SOCIAL SCIENCE/GEOGRAPHY/Soil map.png"
   },
   {
     "subject": "English",
@@ -87,7 +87,7 @@ window.PORTFOLIO_FILES = [
     "subject": "Economics",
     "section": "Pen and Paper Test",
     "title": "Eco pt 2",
-    "path": "portfolio-files/SOCIAL SCIENCE/ECONOMICS /Eco pt 2.pdf"
+    "path": "portfolio-files/SOCIAL SCIENCE/ECONOMICS/Eco pt 2.pdf"
   },
   {
     "subject": "English",
@@ -99,13 +99,13 @@ window.PORTFOLIO_FILES = [
     "subject": "Economics",
     "section": "Multiple Assessment",
     "title": "Pie chart activity",
-    "path": "portfolio-files/SOCIAL SCIENCE/ECONOMICS /Pie chart activity.pdf"
+    "path": "portfolio-files/SOCIAL SCIENCE/ECONOMICS/Pie chart activity.pdf"
   },
   {
     "subject": "History",
     "section": "Pen and Paper Test",
     "title": "PT-2 QP",
-    "path": "portfolio-files/SOCIAL SCIENCE/HISTORY /PT-2 QP.pdf"
+    "path": "portfolio-files/SOCIAL SCIENCE/HISTORY/PT-2 QP.pdf"
   },
   {
     "subject": "Physics",
@@ -141,7 +141,7 @@ window.PORTFOLIO_FILES = [
     "subject": "Geography",
     "section": "Multiple Assessment",
     "title": "Save tiger poster",
-    "path": "portfolio-files/SOCIAL SCIENCE/GEOGRAPHY /Save tiger poster.pdf"
+    "path": "portfolio-files/SOCIAL SCIENCE/GEOGRAPHY/Save tiger poster.pdf"
   },
   {
     "subject": "French",
@@ -153,25 +153,25 @@ window.PORTFOLIO_FILES = [
     "subject": "Political Science",
     "section": "Subject Assessment",
     "title": "Copy of CBSE Project",
-    "path": "portfolio-files/SOCIAL SCIENCE/POLITICS /Copy of CBSE Project.pdf"
+    "path": "portfolio-files/SOCIAL SCIENCE/POLITICS/Copy of CBSE Project.pdf"
   },
   {
     "subject": "Geography",
     "section": "Multiple Assessment",
     "title": "Rice and wheat map",
-    "path": "portfolio-files/SOCIAL SCIENCE/GEOGRAPHY /Rice and wheat map.pdf"
+    "path": "portfolio-files/SOCIAL SCIENCE/GEOGRAPHY/Rice and wheat map.pdf"
   },
   {
     "subject": "Political Science",
     "section": "Extra Work Done",
     "title": "Scheduled languages",
-    "path": "portfolio-files/SOCIAL SCIENCE/POLITICS /Scheduled languages.png"
+    "path": "portfolio-files/SOCIAL SCIENCE/POLITICS/Scheduled languages.png"
   },
   {
     "subject": "Geography",
     "section": "Multiple Assessment",
     "title": "Minerals map",
-    "path": "portfolio-files/SOCIAL SCIENCE/GEOGRAPHY /Minerals map.pdf"
+    "path": "portfolio-files/SOCIAL SCIENCE/GEOGRAPHY/Minerals map.pdf"
   },
   {
     "subject": "Artificial Intelligence",
@@ -183,13 +183,13 @@ window.PORTFOLIO_FILES = [
     "subject": "Political Science",
     "section": "Multiple Assessment",
     "title": "MCQ",
-    "path": "portfolio-files/SOCIAL SCIENCE/POLITICS /MCQ.pdf"
+    "path": "portfolio-files/SOCIAL SCIENCE/POLITICS/MCQ.pdf"
   },
   {
     "subject": "Geography",
     "section": "Pen and Paper Test",
     "title": "Test 1 geography",
-    "path": "portfolio-files/SOCIAL SCIENCE/GEOGRAPHY /Test 1 geography.pdf"
+    "path": "portfolio-files/SOCIAL SCIENCE/GEOGRAPHY/Test 1 geography.pdf"
   },
   {
     "subject": "Chemistry",
@@ -243,7 +243,7 @@ window.PORTFOLIO_FILES = [
     "subject": "History",
     "section": "Pen and Paper Test",
     "title": "Test 1 hist",
-    "path": "portfolio-files/SOCIAL SCIENCE/HISTORY /Test 1 hist.pdf"
+    "path": "portfolio-files/SOCIAL SCIENCE/HISTORY/Test 1 hist.pdf"
   },
   {
     "subject": "Mathematics",
@@ -267,7 +267,7 @@ window.PORTFOLIO_FILES = [
     "subject": "Economics",
     "section": "Multiple Assessment",
     "title": "Logo",
-    "path": "portfolio-files/SOCIAL SCIENCE/ECONOMICS /Logo.pdf"
+    "path": "portfolio-files/SOCIAL SCIENCE/ECONOMICS/Logo.pdf"
   },
   {
     "subject": "French",
@@ -291,19 +291,19 @@ window.PORTFOLIO_FILES = [
     "subject": "Geography",
     "section": "Pen and Paper Test",
     "title": "Pt 1 geo",
-    "path": "portfolio-files/SOCIAL SCIENCE/GEOGRAPHY /Pt 1 geo.pdf"
+    "path": "portfolio-files/SOCIAL SCIENCE/GEOGRAPHY/Pt 1 geo.pdf"
   },
   {
     "subject": "Economics",
     "section": "Pen and Paper Test",
     "title": "Test 1 eco",
-    "path": "portfolio-files/SOCIAL SCIENCE/ECONOMICS /Test 1 eco.pdf"
+    "path": "portfolio-files/SOCIAL SCIENCE/ECONOMICS/Test 1 eco.pdf"
   },
   {
     "subject": "Political Science",
     "section": "Pen and Paper Test",
     "title": "Pt 2 politics",
-    "path": "portfolio-files/SOCIAL SCIENCE/POLITICS /Pt 2 politics.pdf"
+    "path": "portfolio-files/SOCIAL SCIENCE/POLITICS/Pt 2 politics.pdf"
   },
   {
     "subject": "Physics",
@@ -321,19 +321,19 @@ window.PORTFOLIO_FILES = [
     "subject": "Geography",
     "section": "Multiple Assessment",
     "title": "Imdustries map",
-    "path": "portfolio-files/SOCIAL SCIENCE/GEOGRAPHY /Imdustries map.pdf"
+    "path": "portfolio-files/SOCIAL SCIENCE/GEOGRAPHY/Imdustries map.pdf"
   },
   {
     "subject": "Political Science",
     "section": "Extra Work Done",
     "title": "Ethnic composition",
-    "path": "portfolio-files/SOCIAL SCIENCE/POLITICS /Ethnic composition.pdf"
+    "path": "portfolio-files/SOCIAL SCIENCE/POLITICS/Ethnic composition.pdf"
   },
   {
     "subject": "Political Science",
     "section": "Pen and Paper Test",
     "title": "Pt 1 politics",
-    "path": "portfolio-files/SOCIAL SCIENCE/POLITICS /Pt 1 politics.jpeg"
+    "path": "portfolio-files/SOCIAL SCIENCE/POLITICS/Pt 1 politics.jpeg"
   },
   {
     "subject": "French",
@@ -357,7 +357,7 @@ window.PORTFOLIO_FILES = [
     "subject": "Geography",
     "section": "Multiple Assessment",
     "title": "Major dams map",
-    "path": "portfolio-files/SOCIAL SCIENCE/GEOGRAPHY /Major dams map.pdf"
+    "path": "portfolio-files/SOCIAL SCIENCE/GEOGRAPHY/Major dams map.pdf"
   },
   {
     "subject": "Biology",
@@ -381,7 +381,7 @@ window.PORTFOLIO_FILES = [
     "subject": "History",
     "section": "Subject Assessment",
     "title": "CBSE Project",
-    "path": "portfolio-files/SOCIAL SCIENCE/HISTORY /CBSE Project.pdf"
+    "path": "portfolio-files/SOCIAL SCIENCE/HISTORY/CBSE Project.pdf"
   },
   {
     "subject": "Chemistry",
@@ -393,7 +393,7 @@ window.PORTFOLIO_FILES = [
     "subject": "History",
     "section": "Multiple Assessment",
     "title": "Map",
-    "path": "portfolio-files/SOCIAL SCIENCE/HISTORY /Map.pdf"
+    "path": "portfolio-files/SOCIAL SCIENCE/HISTORY/Map.pdf"
   },
   {
     "subject": "Chemistry",
@@ -411,7 +411,7 @@ window.PORTFOLIO_FILES = [
     "subject": "Geography",
     "section": "Pen and Paper Test",
     "title": "Pt 2 geo",
-    "path": "portfolio-files/SOCIAL SCIENCE/GEOGRAPHY /Pt 2 geo.pdf"
+    "path": "portfolio-files/SOCIAL SCIENCE/GEOGRAPHY/Pt 2 geo.pdf"
   },
   {
     "subject": "Physics",
@@ -465,7 +465,7 @@ window.PORTFOLIO_FILES = [
     "subject": "Economics",
     "section": "Multiple Assessment",
     "title": "BMI Activity",
-    "path": "portfolio-files/SOCIAL SCIENCE/ECONOMICS /BMI Activity.pdf"
+    "path": "portfolio-files/SOCIAL SCIENCE/ECONOMICS/BMI Activity.pdf"
   },
   {
     "subject": "Chemistry",
@@ -591,6 +591,6 @@ window.PORTFOLIO_FILES = [
     "subject": "Economics",
     "section": "Subject Assessment",
     "title": "RBI Economic Stability",
-    "path": "portfolio-files/SOCIAL SCIENCE/ECONOMICS /RBI Economic Stability.pdf"
+    "path": "portfolio-files/SOCIAL SCIENCE/ECONOMICS/RBI Economic Stability.pdf"
   }
 ];
